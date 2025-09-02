@@ -1,0 +1,26 @@
+# CI4 Writable
+writable/cache/*
+!writable/cache/.gitkeep
+
+writable/logs/*
+!writable/logs/.gitkeep
+
+writable/session/*
+!writable/session/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# Composer
+vendor/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log
+
+# XAMPP / Local
+*.sql
+*.zip
+*.tar.gz
